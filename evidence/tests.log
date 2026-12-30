@@ -1,0 +1,16 @@
+test_affine_response_all_hours (course.test_repair.RepairTest.test_affine_response_all_hours) ... ok
+test_injection_history_only (course.test_repair.RepairTest.test_injection_history_only) ... ok
+test_mixed_strengths (course.test_repair.RepairTest.test_mixed_strengths) ... ok
+test_no_budget_or_candidate (course.test_repair.RepairTest.test_no_budget_or_candidate) ... ok
+test_rank_one_vs_full_rerun (course.test_repair.RepairTest.test_rank_one_vs_full_rerun) ... ok
+test_same_hour_and_endpoints (course.test_repair.RepairTest.test_same_hour_and_endpoints) ... ok
+test_split_targets_disjoint (course.test_repair.RepairTest.test_split_targets_disjoint) ... ok
+test_upstream_cosine_reduction (course.test_repair.RepairTest.test_upstream_cosine_reduction) ... ok
+test_choose_responds_to_actual_coverage (research_agent.test_agent.AgentTest.test_choose_responds_to_actual_coverage) ... ok
+test_overlap_and_errors (research_agent.test_agent.AgentTest.test_overlap_and_errors) ... ok
+test_title_merge_keeps_source_and_terms (research_agent.test_agent.AgentTest.test_title_merge_keeps_source_and_terms) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.268s
+
+OK

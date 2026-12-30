@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><title>LatentTSF 实验结果</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#ecf2f4;color:#112e41;font:18px 'Microsoft YaHei',sans-serif}
+section{margin:0 auto 25px;width:min(1320px,100%);padding:35px 50px 28px;background:white;page-break-after:always}
+.top,footer{font-size:16px;color:#526779}.top{font-weight:bold;color:#09756c}.top span{float:right}
+h1{font-size:35px;margin:13px 0}p{line-height:1.6;margin:0 0 22px}table{font:18px 'Microsoft YaHei',sans-serif;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:11px 13px;text-align:right;border-bottom:1px solid #d6e3e8}
+th{color:#fff;background:#10344b;font-size:17px}td:first-child,th:first-child{text-align:left}td:nth-child(4){font-weight:bold;color:#006f65}
+tr:nth-child(even){background:#eff7f7}h2{font-size:22px;margin:22px 0 12px}pre{padding:22px 30px;color:#f0fffd;font:18px/1.48 Consolas,monospace;background:#112f42;overflow:auto;margin:0}
+.small{font-size:16px;line-height:1.35}#s3 td,#s3 th{font-size:15px;padding:7px 11px}#s3 td:nth-child(2),#s3 th:nth-child(2){text-align:left}
+footer{margin-top:18px;line-height:1.5}section:target{display:block}body:has(:target) section:not(:target){display:none}
+@media(max-width:920px){section{overflow:auto;padding:1rem}td,th{white-space:nowrap}h1{font-size:26px}.top span{display:none}}
+</style><section id="s1"><div class="top">LatentTSF　 /　 变压器传感器预测实验<span>CPU　 /　 01</span></div><h1>两组数据上，隐状态预测的平均误差更小</h1><p>用 720 小时预测后续 96 小时。每组 2,785 个测试窗口，7 个通道。表中对种子 42、43、44 取平均。</p><table><thead><tr><th>数据集</th><th>直接预测 MSE</th><th>隐状态 MSE</th><th>MSE 降幅</th><th>直接预测 MAE</th><th>隐状态 MAE</th></tr></thead><tbody><tr><td>ETTh1</td><td>0.376357</td><td>0.365542</td><td>2.87%</td><td>0.403793</td><td>0.392559</td></tr><tr><td>ETTh2</td><td>0.296270</td><td>0.275483</td><td>7.02%</td><td>0.362420</td><td>0.341685</td></tr></tbody></table><h2>训练程序输出中的测试结果</h2><pre>PyTorch 2.15.0+cpu NumPy 2.4.6
+TEST ETTh1_latent_42 n=2785 MSE=0.364903 MAE=0.393019
+TEST ETTh1_raw_42 n=2785 MSE=0.378333 MAE=0.405621
+TEST ETTh2_latent_42 n=2785 MSE=0.281261 MAE=0.347387
+TEST ETTh2_raw_42 n=2785 MSE=0.304286 MAE=0.370243
+TEST ETTh1_latent_43 n=2785 MSE=0.365366 MAE=0.391795
+TEST ETTh1_raw_43 n=2785 MSE=0.377784 MAE=0.405469
+TEST ETTh2_latent_43 n=2785 MSE=0.274916 MAE=0.340434
+TEST ETTh2_raw_43 n=2785 MSE=0.298040 MAE=0.363088
+TEST ETTh1_latent_44 n=2785 MSE=0.366357 MAE=0.392865
+TEST ETTh1_raw_44 n=2785 MSE=0.372955 MAE=0.400290
+TEST ETTh2_latent_44 n=2785 MSE=0.270270 MAE=0.337234
+TEST ETTh2_raw_44 n=2785 MSE=0.286484 MAE=0.353930</pre><footer>数据来自 baselines.csv 与 training.log。MSE 与 MAE 均在按训练集标准化后的空间计算。</footer></section><section id="s2"><div class="top">LatentTSF　 /　 变压器传感器预测实验<span>CPU　 /　 02</span></div><h1>只修 4 个点，预测会改变多少？</h1><p>每个历史窗口加入 12 处人工尖峰。漂移的参照是同一模型未额外污染时的输出，MSE 的参照是真实未来。</p><table><thead><tr><th>数据与扰动</th><th>幅度法漂移</th><th>影响法漂移</th><th>漂移降幅</th><th>幅度法 MSE</th><th>影响法 MSE</th><th>MSE 降幅</th></tr></thead><tbody><tr><td>ETTh1　4σ</td><td>0.0009486</td><td>0.0004155</td><td>56.20%</td><td>0.366608</td><td>0.365999</td><td>0.17%</td></tr><tr><td>ETTh2　4σ</td><td>0.0010638</td><td>0.0005417</td><td>49.08%</td><td>0.276327</td><td>0.276055</td><td>0.10%</td></tr><tr><td>ETTh1　8σ</td><td>0.0037149</td><td>0.0015114</td><td>59.31%</td><td>0.369469</td><td>0.367087</td><td>0.64%</td></tr><tr><td>ETTh2　8σ</td><td>0.0042558</td><td>0.0021070</td><td>50.49%</td><td>0.279388</td><td>0.277802</td><td>0.57%</td></tr><tr><td>ETTh1　混合</td><td>0.0023003</td><td>0.0013050</td><td>43.27%</td><td>0.367870</td><td>0.366796</td><td>0.29%</td></tr><tr><td>ETTh2　混合</td><td>0.0025475</td><td>0.0016988</td><td>33.32%</td><td>0.277975</td><td>0.277287</td><td>0.25%</td></tr></tbody></table><h2>12 个候选的评分耗时</h2><table><thead><tr><th>数据集</th><th>候选数</th><th>批量重跑</th><th>增量计算</th><th>分数最大绝对差</th><th>前四名</th></tr></thead><tbody><tr><td>ETTh1</td><td>12</td><td>9.426 ms</td><td>0.719 ms</td><td>1.75e-10</td><td>一致</td></tr><tr><td>ETTh2</td><td>12</td><td>19.638 ms</td><td>1.355 ms</td><td>4.07e-10</td><td>一致</td></tr></tbody></table><footer>数据来自 robustness.csv 与 benchmark.json。计时为单线程 CPU、种子 42 的首窗口，预热 10 次后记录 100 次中位数。</footer></section><section id="s3"><div class="top">LatentTSF　 /　 变压器传感器预测实验<span>CPU　 /　 03</span></div><h1>文献检索与回归测试</h1><p>程序按未覆盖方向和候选数量安排查询。共检索 8 轮，合并后得到 162 条候选。</p><table><thead><tr><th>检索方向</th><th>检索词</th><th>arXiv</th><th>Crossref</th><th>新增题名</th></tr></thead><tbody><tr><td>1　潜状态预测</td><td>latent time series forecasting</td><td>16</td><td>16</td><td>27</td></tr><tr><td>2　线性预测器</td><td>DLinear time series forecasting</td><td>16</td><td>16</td><td>20</td></tr><tr><td>3　修复预算</td><td>budget constrained data cleaning time series</td><td>16</td><td>16</td><td>31</td></tr><tr><td>4　反事实影响</td><td>counterfactual time series forecasting</td><td>16</td><td>16</td><td>24</td></tr><tr><td>5　时序修复</td><td>time series data repair outliers</td><td>0</td><td>16</td><td>14</td></tr><tr><td>6　潜状态预测</td><td>LatentTSF latent states forecasting</td><td>1</td><td>16</td><td>12</td></tr><tr><td>7　修复预算</td><td>data repair budget downstream machine learning</td><td>16</td><td>16</td><td>32</td></tr><tr><td>8　线性预测器</td><td>DLinear time series forecasting explanation</td><td>1</td><td>16</td><td>2</td></tr></tbody></table><h2>单元测试实际输出</h2><pre class='small'>test_affine_response_all_hours (course.test_repair.RepairTest.test_affine_response_all_hours) ... ok
+test_injection_history_only (course.test_repair.RepairTest.test_injection_history_only) ... ok
+test_mixed_strengths (course.test_repair.RepairTest.test_mixed_strengths) ... ok
+test_no_budget_or_candidate (course.test_repair.RepairTest.test_no_budget_or_candidate) ... ok
+test_rank_one_vs_full_rerun (course.test_repair.RepairTest.test_rank_one_vs_full_rerun) ... ok
+test_same_hour_and_endpoints (course.test_repair.RepairTest.test_same_hour_and_endpoints) ... ok
+test_split_targets_disjoint (course.test_repair.RepairTest.test_split_targets_disjoint) ... ok
+test_upstream_cosine_reduction (course.test_repair.RepairTest.test_upstream_cosine_reduction) ... ok
+test_choose_responds_to_actual_coverage (research_agent.test_agent.AgentTest.test_choose_responds_to_actual_coverage) ... ok
+test_overlap_and_errors (research_agent.test_agent.AgentTest.test_overlap_and_errors) ... ok
+test_title_merge_keeps_source_and_terms (research_agent.test_agent.AgentTest.test_title_merge_keeps_source_and_terms) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.268s
+
+OK</pre><footer>原始记录见 agent.log 与 tests.log。文献与专利的逐项对照见 research_agent/report.md。</footer></section></html>

@@ -1,0 +1,25 @@
+ETTh1 42 original n=2785  amplitude/impact MSE 0.364903/0.364903  drift 0.00000000/0.00000000
+ETTh1 42 weak     n=2785  amplitude/impact MSE 0.365814/0.365290  drift 0.00078880/0.00035017
+ETTh1 42 strong   n=2785  amplitude/impact MSE 0.368212/0.366213  drift 0.00309017/0.00127389
+ETTh1 42 mixed    n=2785  amplitude/impact MSE 0.366832/0.365948  drift 0.00191350/0.00110002
+ETTh2 42 original n=2785  amplitude/impact MSE 0.281261/0.281261  drift 0.00000000/0.00000000
+ETTh2 42 weak     n=2785  amplitude/impact MSE 0.281813/0.281707  drift 0.00080990/0.00041418
+ETTh2 42 strong   n=2785  amplitude/impact MSE 0.284020/0.283062  drift 0.00324180/0.00160849
+ETTh2 42 mixed    n=2785  amplitude/impact MSE 0.283080/0.282641  drift 0.00195105/0.00129109
+ETTh1 43 original n=2785  amplitude/impact MSE 0.365366/0.365366  drift 0.00000000/0.00000000
+ETTh1 43 weak     n=2785  amplitude/impact MSE 0.366528/0.365863  drift 0.00105076/0.00045730
+ETTh1 43 strong   n=2785  amplitude/impact MSE 0.369682/0.367060  drift 0.00411430/0.00166393
+ETTh1 43 mixed    n=2785  amplitude/impact MSE 0.367952/0.366749  drift 0.00254686/0.00143684
+ETTh2 43 original n=2785  amplitude/impact MSE 0.274916/0.274916  drift 0.00000000/0.00000000
+ETTh2 43 weak     n=2785  amplitude/impact MSE 0.275703/0.275448  drift 0.00100718/0.00050653
+ETTh2 43 strong   n=2785  amplitude/impact MSE 0.278589/0.277071  drift 0.00402951/0.00197019
+ETTh2 43 mixed    n=2785  amplitude/impact MSE 0.277276/0.276591  drift 0.00241335/0.00158742
+ETTh1 44 original n=2785  amplitude/impact MSE 0.366357/0.366357  drift 0.00000000/0.00000000
+ETTh1 44 weak     n=2785  amplitude/impact MSE 0.367482/0.366845  drift 0.00100625/0.00043908
+ETTh1 44 strong   n=2785  amplitude/impact MSE 0.370513/0.367989  drift 0.00394027/0.00159648
+ETTh1 44 mixed    n=2785  amplitude/impact MSE 0.368825/0.367692  drift 0.00244054/0.00137803
+ETTh2 44 original n=2785  amplitude/impact MSE 0.270270/0.270270  drift 0.00000000/0.00000000
+ETTh2 44 weak     n=2785  amplitude/impact MSE 0.271466/0.271010  drift 0.00137429/0.00070446
+ETTh2 44 strong   n=2785  amplitude/impact MSE 0.275553/0.273273  drift 0.00549604/0.00274223
+ETTh2 44 mixed    n=2785  amplitude/impact MSE 0.273569/0.272629  drift 0.00327817/0.00221789
+Saved baselines.csv and robustness.csv

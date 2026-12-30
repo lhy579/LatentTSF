@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "ETTh1",
+    "seed": 42,
+    "candidates": 12,
+    "repetitions": 100,
+    "rerun_ms": 9.42575,
+    "update_ms": 0.7188,
+    "max_abs_diff": 1.7462298274040222e-10,
+    "top4_equal": true
+  },
+  {
+    "dataset": "ETTh2",
+    "seed": 42,
+    "candidates": 12,
+    "repetitions": 100,
+    "rerun_ms": 19.638199999999998,
+    "update_ms": 1.35535,
+    "max_abs_diff": 4.0745362639427185e-10,
+    "top4_equal": true
+  }
+]
