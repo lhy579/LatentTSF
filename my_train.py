@@ -29,14 +29,8 @@ import numpy as np
 
 import time
 from torch import optim
-import wandb
-
-from utils.tools import EarlyStopping, adjust_learning_rate, visual
 from utils.metrics import metric
 
-from my_utils import model_dict, args_train, set_seed, acquire_device, get_data, save_result_csv
-from my_AE import get_autoencoder
-from my_MAE import MaskedAutoEncoder
 
 
 def cosine_similarity_loss(pred_embedding, target_embedding):
@@ -44,6 +38,7 @@ def cosine_similarity_loss(pred_embedding, target_embedding):
     Cosine-similarity loss between predicted and target embeddings.
     Returns 1 - mean(cosine_similarity); range [0, 2].
     """
+    # 式 (5) 的对齐项。这里逐时刻计算 D 维余弦再平均，与整段展平的写法有差异。
     pred_flat = pred_embedding.reshape(-1, pred_embedding.shape[-1])
     target_flat = target_embedding.reshape(-1, target_embedding.shape[-1])
     cos_sim = F.cosine_similarity(pred_flat, target_flat, dim=-1)
@@ -100,6 +95,7 @@ def compute_latent_loss(z_pred, z_target, mse_weight=1.0, cosine_weight=1.0):
     z_pred:   predicted latent, shape (batch, seq_len, d_model)
     z_target: target latent,    shape (batch, seq_len, d_model)
     """
+    # 式 (5) 的预测项使用逐元素均方误差。默认脚本设置 α=10、β=15。
     mse_loss = F.mse_loss(z_pred, z_target)
     cos_loss = cosine_similarity_loss(z_pred, z_target)
     
@@ -221,6 +217,7 @@ def test_epoch(args, model, test_data, test_loader, setting, device,
                     input_np = test_data.inverse_transform(input_np.reshape(in_shape[0] * in_shape[1], -1)).reshape(in_shape)
                 gt = np.concatenate((input_np[0, :, -1], batch_y[0, :, -1]), axis=0)
                 pd = np.concatenate((input_np[0, :, -1], outputs[0, :, -1]), axis=0)
+                from utils.tools import visual
                 visual(gt, pd, os.path.join(folder_path, str(i) + '.pdf'))
 
     preds = np.concatenate(preds, axis=0)
@@ -242,6 +239,13 @@ def test_epoch(args, model, test_data, test_loader, setting, device,
 
 
 if __name__ == "__main__":
+    # 复用损失函数时不初始化其余模型、远程数据加载器或实验跟踪器。
+    import wandb
+    from utils.tools import EarlyStopping, adjust_learning_rate
+    from my_utils import model_dict, args_train, set_seed, acquire_device, get_data, save_result_csv
+    from my_AE import get_autoencoder
+    from my_MAE import MaskedAutoEncoder
+
     args = args_train()
 
     # Resolve derived args once (used across iterations / setup blocks below)
@@ -532,6 +536,7 @@ if __name__ == "__main__":
 
                     amp_ctx = torch.cuda.amp.autocast() if args.use_amp else contextlib.nullcontext()
                     with amp_ctx:
+                        # 式 (3) 预测器读取历史状态。未来状态 z_y 只用于训练监督。
                         z_pred = model(z_x, batch_x_mark, dec_inp, batch_y_mark)
                         z_pred = z_pred[:, -args.pred_len:, :]
 
@@ -539,6 +544,7 @@ if __name__ == "__main__":
                             z_pred, z_y, mse_weight=mse_weight, cosine_weight=cosine_weight
                         )
 
+                        # 式 (4) 将预测的隐状态还原到 7 个测量通道。
                         y_pred = encoder_decode(encoder, z_pred, encoder_type)
                         perceptual_loss = criterion(y_pred[:, :, f_dim:], batch_y_target[:, :, f_dim:])
 

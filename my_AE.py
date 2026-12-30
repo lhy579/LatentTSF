@@ -6,11 +6,6 @@ import numpy as np
 
 import time
 from torch import optim
-import wandb
-
-from utils.tools import EarlyStopping, adjust_learning_rate, visual
-
-from my_utils import args_train, set_seed, acquire_device, get_data
 from RevIN import RevIN
 
 
@@ -44,10 +39,12 @@ class AutoEncoder(nn.Module):
         )
 
     def encode(self, x):
+        # 论文式 (1) 逐时刻编码。MLP 只作用于最后一维，保留批次和时间顺序。
         latent = self.encoder(x)
         return latent
 
     def decode(self, latent):
+        # 式 (1) 重建已知时刻。式 (4) 用同一解码器将预测状态还原为未来读数。
         x = self.decoder(latent)
         return x
 
@@ -335,6 +332,11 @@ def valid_autoencoder(args, model, valid_loader, criterion, device):
 
 
 if __name__ == "__main__":
+    # 仅原版完整训练入口需要日志服务和全套数据加载器。
+    import wandb
+    from utils.tools import EarlyStopping, adjust_learning_rate, visual
+    from my_utils import args_train, set_seed, acquire_device, get_data
+
     args = args_train()
 
     ae_type = getattr(args, 'ae_type', 'MLP').upper()
@@ -407,6 +409,7 @@ if __name__ == "__main__":
         model_optim = optim.Adam(model.parameters(), lr=args.learning_rate)
         ae_loss_type = getattr(args, 'ae_loss', 'MSE').upper()
         if ae_loss_type == 'MAE':
+            # 式 (2) 用绝对误差训练自编码器。这里对批次、时间、通道一并求均值。
             criterion = nn.L1Loss()
             print(f"Using MAE (L1Loss) for AutoEncoder training")
         else:
