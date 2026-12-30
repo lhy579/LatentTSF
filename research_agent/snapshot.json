@@ -1,0 +1,2661 @@
+{
+  "date": "2026-12-30",
+  "plan": {
+    "topic": "传感器尖峰干扰下，怎样用有限修改次数保护多步预测？",
+    "project": "LatentTSF",
+    "idea": "在逐时刻编码器与共享 DLinear 之间，用单小时编码增量和时间响应列计算反事实预测，按解码后的变化选择有限个修复点。",
+    "groups": {
+      "潜状态预测": [
+        "latenttsf",
+        "latent time series",
+        "latent space forecast",
+        "latent forecasting",
+        "latent states",
+        "latent representation"
+      ],
+      "线性预测器": [
+        "dlinear",
+        "linear forecasting",
+        "linear model",
+        "linear layers",
+        "linear time series"
+      ],
+      "时序修复": [
+        "data repair",
+        "data cleaning",
+        "spike",
+        "outlier",
+        "time series repair",
+        "series cleaning",
+        "corrupted",
+        "corruption",
+        "cleaning time series",
+        "repairing time series"
+      ],
+      "反事实影响": [
+        "counterfactual",
+        "influence function",
+        "perturbation",
+        "attribution",
+        "sensitivity",
+        "influence score"
+      ],
+      "修复预算": [
+        "budget",
+        "top-k",
+        "top k",
+        "limited repairs",
+        "limited number",
+        "resource constraint"
+      ]
+    },
+    "queries": [
+      [
+        "潜状态预测",
+        "latent time series forecasting"
+      ],
+      [
+        "线性预测器",
+        "DLinear time series forecasting"
+      ],
+      [
+        "时序修复",
+        "time series data repair outliers"
+      ],
+      [
+        "反事实影响",
+        "counterfactual time series forecasting"
+      ],
+      [
+        "修复预算",
+        "budget constrained data cleaning time series"
+      ],
+      [
+        "时序修复",
+        "robust time series forecasting corrupted observations"
+      ],
+      [
+        "反事实影响",
+        "time series forecasting influence functions"
+      ],
+      [
+        "修复预算",
+        "data repair budget downstream machine learning"
+      ],
+      [
+        "线性预测器",
+        "DLinear time series forecasting explanation"
+      ],
+      [
+        "潜状态预测",
+        "LatentTSF latent states forecasting"
+      ]
+    ],
+    "rounds": 8
+  },
+  "trace": [
+    {
+      "step": 1,
+      "gap": "潜状态预测",
+      "before": 0,
+      "query": "latent time series forecasting",
+      "sources": {
+        "arxiv": 16,
+        "crossref": 16
+      },
+      "added": 27
+    },
+    {
+      "step": 2,
+      "gap": "线性预测器",
+      "before": 0,
+      "query": "DLinear time series forecasting",
+      "sources": {
+        "arxiv": 16,
+        "crossref": 16
+      },
+      "added": 20
+    },
+    {
+      "step": 3,
+      "gap": "修复预算",
+      "before": 0,
+      "query": "budget constrained data cleaning time series",
+      "sources": {
+        "arxiv": 16,
+        "crossref": 16
+      },
+      "added": 31
+    },
+    {
+      "step": 4,
+      "gap": "反事实影响",
+      "before": 5,
+      "query": "counterfactual time series forecasting",
+      "sources": {
+        "arxiv": 16,
+        "crossref": 16
+      },
+      "added": 24
+    },
+    {
+      "step": 5,
+      "gap": "时序修复",
+      "before": 13,
+      "query": "time series data repair outliers",
+      "sources": {
+        "arxiv": 0,
+        "crossref": 16
+      },
+      "added": 14
+    },
+    {
+      "step": 6,
+      "gap": "潜状态预测",
+      "before": 6,
+      "query": "LatentTSF latent states forecasting",
+      "sources": {
+        "arxiv": 1,
+        "crossref": 16
+      },
+      "added": 12
+    },
+    {
+      "step": 7,
+      "gap": "修复预算",
+      "before": 18,
+      "query": "data repair budget downstream machine learning",
+      "sources": {
+        "arxiv": 16,
+        "crossref": 16
+      },
+      "added": 32
+    },
+    {
+      "step": 8,
+      "gap": "线性预测器",
+      "before": 20,
+      "query": "DLinear time series forecasting explanation",
+      "sources": {
+        "arxiv": 1,
+        "crossref": 16
+      },
+      "added": 2
+    }
+  ],
+  "records": [
+    {
+      "title": "Beyond MSE: Ordinal Cross-Entropy for Probabilistic Time Series Forecasting",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.10200",
+      "matches": {
+        "线性预测器": [
+          "dlinear",
+          "linear model"
+        ],
+        "时序修复": [
+          "outlier"
+        ],
+        "反事实影响": [
+          "influence function"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "A Self-supervised Approach to Hierarchical Forecasting with Applications to Groupwise Synthetic Controls",
+      "year": "2019",
+      "url": "https://arxiv.org/abs/1906.10586",
+      "matches": {
+        "线性预测器": [
+          "linear model"
+        ],
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Akane: Perplexity-Guided Time Series Data Cleaning",
+      "year": "2024",
+      "url": "https://doi.org/10.1145/3654993",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ],
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Challenges of Explainability in Continual Learning for Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.19382",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ],
+        "反事实影响": [
+          "attribution"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Lightweight Wrappers for Adapting Time Series Foundation Models to Regional Drought Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.17511",
+      "matches": {
+        "反事实影响": [
+          "perturbation"
+        ],
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "MSMixer: Learned Multi-Scale Temporal Mixing with Complementary Linear Shortcut for Long-Term Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.02689",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ],
+        "反事实影响": [
+          "sensitivity"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "On Unlearning for Time-series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.02865",
+      "matches": {
+        "时序修复": [
+          "corrupted"
+        ],
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Superposition Is Not Necessary: A Mechanistic Interpretability Analysis of Transformer Representations for Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.05151",
+      "matches": {
+        "线性预测器": [
+          "dlinear",
+          "linear model"
+        ],
+        "反事实影响": [
+          "perturbation"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2,
+        8
+      ]
+    },
+    {
+      "title": ": Diagnosing Time Representations for Time-Series Forecasting with Counterfactual Explanations_supp1-3327389.mp4",
+      "year": "None",
+      "url": "https://doi.org/10.1109/tvcg.2023.3327389/mm1",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "A Methodology For Data Cleaning Of Wind Speed Time Series",
+      "year": "2016",
+      "url": "https://doi.org/10.21528/cbic2011-18.5",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Accommodation of Outliers in Time Series Data: An Alternative Method*",
+      "year": "2010",
+      "url": "https://doi.org/10.3923/ajms.2010.277.286",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Adaptive Linear Networks for Irregular Multivariate Time Series Forecasting in Big Data Systems",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.00590",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Adaptive Sparsity Level during Training for Efficient Time Series Forecasting with Transformers",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2305.18382",
+      "matches": {
+        "线性预测器": [
+          "dlinear",
+          "linear model"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Alert-Preserving Lossy Compression of Monitoring Time Series",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.32894",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Application of PRA and Machine Learning Algorithm in Budget Data Acquisition and Processing System",
+      "year": "2022",
+      "url": "https://doi.org/10.1109/acmlc58173.2022.00012",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Aurora-X: Built for Extreme Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.31038",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Automated Budget Forecasting Using Machine Learning",
+      "year": "2025",
+      "url": "https://doi.org/10.1109/upwiecon67212.2025.11390531",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Budget Estimation Data for Government Repair Jobs",
+      "year": "1976",
+      "url": "https://doi.org/10.2150/jieij1917.60.4_158",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Budget-Constrained Real-Time Bidding Optimization",
+      "year": "2020",
+      "url": "https://doi.org/10.1145/3375393",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Budgeted Cache Repair for Cross-Context KV-Cache Reuse",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.02233",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Budgeted KV-Cache Repair for Evolving Contexts",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.17338",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "CAMEF: Causal-Augmented Multi-Modality Event-Driven Financial Forecasting by Integrating Time Series Patterns and Salient Macroeconomic Announcements",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2502.04592",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "CHANGE SEMANTIC CONSTRAINED ONLINE DATA CLEANING METHOD FOR REAL-TIME OBSERVATIONAL DATA STREAM",
+      "year": "2016",
+      "url": "https://doi.org/10.5194/isprsarchives-xli-b2-177-2016",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "CMoS: Rethinking Time Series Prediction Through the Lens of Chunk-wise Spatial Correlations",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.19090",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Causal Inference in Non-linear Time-series using Deep Networks and Knockoff Counterfactuals",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2109.10817",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Clean4TSDB: A Data Cleaning Tool for Time Series Databases",
+      "year": "2024",
+      "url": "https://doi.org/10.14778/3685800.3685879",
+      "matches": {
+        "时序修复": [
+          "data cleaning",
+          "series cleaning",
+          "time series repair"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Collaborative Imputation of Urban Time Series through Cross-city Meta-learning",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2501.11306",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "ConTex: Reformulating Counterfactual Generation For Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.18049",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Conformal Counterfactual Forecasting with Reduced Uncertainty for Time Series Predictions",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/sami68106.2026.11420585",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Contiguity, Not Importance: Budgeted Repair of Stale KV Caches After Document Edits",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.17983",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Cost-Aware Automatic Program Repair",
+      "year": "2013",
+      "url": "https://arxiv.org/abs/1307.7281",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Counterfactual Explanation for Multivariate Time Series Forecasting with Exogenous Variables",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.06906",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Counterfactual Explanations for Multivariate Time Series",
+      "year": "2021",
+      "url": "https://doi.org/10.1109/icapai49758.2021.9462056",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Counterfactual Explanations for Time Series Forecasting",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2310.08137",
+      "matches": {
+        "反事实影响": [
+          "counterfactual",
+          "perturbation"
+        ]
+      },
+      "sources": [
+        "arxiv",
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Counterfactual Forecasting for Panel Data",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.06189",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Detecting Outliers in Time Series Data",
+      "year": "1982",
+      "url": "https://doi.org/10.1080/01621459.1982.10477880",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Detecting a Shift Is Not Enough: Exact Minimax Limits of Linear Representation Repair",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.08069",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Detection of outliers in bivariate time series data",
+      "year": "1987",
+      "url": "https://doi.org/10.1080/03610928708829599",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Diagnosing and Repairing Factual Errors in RAG under Budget Constraints",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.29377",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Disentangling Coarse and Fine Latent Dynamics for Probabilistic Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.24963/ijcai.2026/602",
+      "matches": {
+        "潜状态预测": [
+          "latent states"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "DoFlow: Flow-based Generative Models for Interventional and Counterfactual Forecasting on Time Series",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.02137",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Does Scaling Law Apply in Time Series Forecasting?",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.10172",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Does Synthetic Data Help? Empirical Evidence from Deep Learning Time Series Forecasters",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.06032",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Domain Adaptation for Industrial Time-series Forecasting via Counterfactual Inference",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2407.14214",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "EcoScratch: Cost-Effective Multimodal Repair for Scratch Using Execution Feedback",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2603.29624",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Ellipsoidal Time Series Forecasting",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.17370",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Encrypted data repair based on Reed-Solomon and machine learning",
+      "year": "2025",
+      "url": "https://doi.org/10.1117/12.3082765",
+      "matches": {
+        "时序修复": [
+          "data repair"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Enhancing Long-Term Time Series Forecasting via Hybrid DLinear-PatchTST Ensemble Framework",
+      "year": "2025",
+      "url": "https://doi.org/10.54254/2755-2721/2025.kl22290",
+      "matches": {
+        "线性预测器": [
+          "dlinear",
+          "linear model"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        2,
+        8
+      ]
+    },
+    {
+      "title": "Enhancing the Locality and Breaking the Memory Bottleneck of Transformer on Time Series Forecasting",
+      "year": "2019",
+      "url": "https://arxiv.org/abs/1907.00235",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Evaluating Interactive 2D Visualization as a Sample Selection Strategy for Biomedical Time-Series Data Annotation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2603.26592",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "EvtGraph: Event-Adaptive Compression for Sparse Temporal Graph Learning in Multimodal Time Series",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2608.04368",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Explainable time-series forecasting with sampling-free SHAP for Transformers",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.20514",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Filtering Outliers in GNSS Time Series Data in Real-Time Bridge Monitoring",
+      "year": "2023",
+      "url": "https://doi.org/10.1007/978-981-99-2345-8_67",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Finding Errors Is Not Enough: Auditing Repair Opportunities in Continuous Korean Sign Language Interfaces",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.46305",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Finding multivariate outliers in fMRI time-series data",
+      "year": "2014",
+      "url": "https://doi.org/10.1016/j.compbiomed.2014.05.010",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Forecasting time series with outliers",
+      "year": "1993",
+      "url": "https://doi.org/10.1002/for.3980120103",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "From Observations to States: Latent Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2602.00297",
+      "matches": {
+        "潜状态预测": [
+          "latent representation",
+          "latent states",
+          "latent time series",
+          "latenttsf"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1,
+        6
+      ]
+    },
+    {
+      "title": "Government Construction Project Budget Prediction Using Machine Learning",
+      "year": "2022",
+      "url": "https://doi.org/10.12720/jait.13.1.29-35",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "HN-MVTS: HyperNetwork-based Multivariate Time Series Forecasting",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.08340",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Human-In-The-Loop Automatic Program Repair",
+      "year": "2019",
+      "url": "https://arxiv.org/abs/1912.07758",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "IBMA: An Imputation-Based Mixup Augmentation Using Self-Supervised Learning for Time Series Data",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.07930",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Improve Budget Analysis With Machine Learning, Data Analytics",
+      "year": "2020",
+      "url": "https://doi.org/10.56251/slqb6384",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Information Bottleneck Learning for Faithful Time Series Forecasting Explanations",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.28124",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "LLM-Enhanced Reinforcement Learning for Time Series Anomaly Detection",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.02511",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "LassoForest: CGPA Dynamics through Time-Series Forecasting and Counterfactual Analysis of Alcohol Consumption",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/qpain69676.2026.11545647",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Latent Diffusion Transformer for Probabilistic Time Series Forecasting",
+      "year": "2024",
+      "url": "https://doi.org/10.1609/aaai.v38i11.29085",
+      "matches": {
+        "潜状态预测": [
+          "latent representation"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1,
+        6
+      ]
+    },
+    {
+      "title": "LatentGraph: From Latent States to Rule-based Expressions for Explainable Financial Forecasting",
+      "year": "2025",
+      "url": "https://doi.org/10.1145/3768292.3770428",
+      "matches": {
+        "潜状态预测": [
+          "latent states"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Machine Learning to Calculate Trip Budget",
+      "year": "2020",
+      "url": "https://doi.org/10.35940/ijitee.j7389.0891020",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Machine learning under budget constraints",
+      "year": "None",
+      "url": "https://doi.org/10.70675/c3063c3cz620bz413cz8d09zba8ab9132ccb",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Merge-Based Vocabulary Extension Stalls at the Pre-Tokenizer: An English-Preserving Repair for Nepali, Tested in Continued Pretraining",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.33016",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Mixture-of-Linear-Experts for Long-term Time Series Forecasting",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2312.06786",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Monte Carlo EM for Deep Time Series Anomaly Detection",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2112.14436",
+      "matches": {
+        "时序修复": [
+          "corrupted",
+          "outlier"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Motif-Guided Time Series Counterfactual Explanations",
+      "year": "2023",
+      "url": "https://doi.org/10.1007/978-3-031-37731-0_16",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Navigating Time's Possibilities: Plausible Counterfactual Explanations for Multivariate Time-Series Forecast through Genetic Algorithms",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2603.00855",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Neural CDEs as Correctors for Learned Time Series Models",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.12116",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Noise and Sequence Length in Time-Series Forecasting: a Unified Evaluation of Transformers, DLinear, LSTM, and GRU",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/ie69249.2026.11539036",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        2,
+        8
+      ]
+    },
+    {
+      "title": "Online Monitoring Data Cleaning of Transformer Considering Time Series Correlation",
+      "year": "2018",
+      "url": "https://doi.org/10.1109/tdc.2018.8440521",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Optimal Latent Space Forecasting for Large Collections of Short Time Series Using Temporal Matrix Factorization",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2112.08052",
+      "matches": {
+        "潜状态预测": [
+          "latent space forecast",
+          "latent time series"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Outliers detect methods for time series data",
+      "year": "2018",
+      "url": "https://doi.org/10.1080/09720529.2018.1479171",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Outliers detection in time series",
+      "year": "1993",
+      "url": "https://doi.org/10.1080/00949659308811473",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Outliers in Nonstationary Time Series",
+      "year": "2006",
+      "url": "https://doi.org/10.1007/bf03546449",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Outliers in Time Series",
+      "year": "1987",
+      "url": "https://doi.org/10.1007/978-94-009-4790-0_6",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Outliers in financial time series data: Outliers, margin debt, and economic recession",
+      "year": "2022",
+      "url": "https://doi.org/10.1016/j.mlwa.2022.100420",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Outliers in multivariate time series",
+      "year": "2000",
+      "url": "https://doi.org/10.1093/biomet/87.4.789",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Physics-Guided Counterfactual Explanations for Large-Scale Multivariate Time Series: Application in Scalable and Interpretable SEP Event Prediction",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.08999",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Pseudo-Label-Triggered Retraining from Forecast Errors for Online Time Series Forecasting",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.39789",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "RL-MCF: Reinforcement Learning for Counterfactual Explanations in Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1007/978-981-92-8131-2_1",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "ReTAMamba: Reliability-Aware Temporal Aggregation with Mamba for Irregular Clinical Time Series Prediction",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.16380",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Reallocation Outliers in Time Series",
+      "year": "1993",
+      "url": "https://doi.org/10.2307/2986234",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Recompilation Is Not Enough: Test-Guided Decompiled-C Repair",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.07201",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Reducing qubit budget in quantum machine learning",
+      "year": "2021",
+      "url": "https://doi.org/10.1038/s43588-021-00133-9",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Repairs for Whom? Evaluator-Executor Mismatch in Selecting Repairs for Failed LLM Agents",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.38610",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Rethinking the Unsupervised Paradigm in Time Series Anomaly Detection: An Empirical Study and Minimalist Baseline",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.16145",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "SLA-DLinear: Spatio-temporal lag adapter DLinear for interpretable and scalable multivariate time series forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.neucom.2026.134200",
+      "matches": {
+        "线性预测器": [
+          "dlinear"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        2,
+        8
+      ]
+    },
+    {
+      "title": "Semi-decentralized Federated Time Series Prediction with Client Availability Budgets",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2509.03660",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Synthetic Stochastic Time Series from Generative Models",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.30406",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Temporal Latent Auto-Encoder: A Method for Probabilistic Multivariate Time Series Forecasting",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2101.10460",
+      "matches": {
+        "潜状态预测": [
+          "latent space forecast"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Temporally Coherent Counterfactual Explanations for Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1007/978-3-032-37664-0_30",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Three essays on data contaminants, outliers and macroeconomic time series",
+      "year": "None",
+      "url": "https://doi.org/10.33915/etd.1686",
+      "matches": {
+        "时序修复": [
+          "outlier"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        5
+      ]
+    },
+    {
+      "title": "Time Data Cleaning",
+      "year": "2007",
+      "url": "https://doi.org/10.1016/b978-0-240-80869-7.50056-0",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Time Series Data Cleaning Based on Dynamic Speed Constraints",
+      "year": "2020",
+      "url": "https://doi.org/10.1007/978-3-030-62008-0_33",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Time Series Data Cleaning under Multi-Speed Constraints",
+      "year": "2021",
+      "url": "https://doi.org/10.21655/ijsi.1673-7288.00239",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Time Series Data Cleaning: A Survey",
+      "year": "2020",
+      "url": "https://doi.org/10.1109/access.2019.2962152",
+      "matches": {
+        "时序修复": [
+          "data cleaning"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Time series data cleaning",
+      "year": "2017",
+      "url": "https://doi.org/10.14778/3115404.3115410",
+      "matches": {
+        "时序修复": [
+          "data cleaning",
+          "data repair"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Time-Series at the Edge: Tiny Separable CNNs for Wearable Gait Detection and Optimal Sensor Placement",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.00396",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "TimeTuner: Diagnosing Time Representations for Time-Series Forecasting with Counterfactual Explanations",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2307.09916",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv",
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "Towards Time Series Reasoning with LLMs",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2409.11376",
+      "matches": {
+        "潜状态预测": [
+          "latent representation"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "TypiCore: A Hybrid Active Query Strategy for Class-Incremental Learning on Time Series",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.17632",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "UrbanAI 2025 Challenge: Linear vs Transformer Models for Long-Horizon Exogenous Temperature Forecasting",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.10866",
+      "matches": {
+        "线性预测器": [
+          "dlinear",
+          "linear model"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Variational Mode Decomposition and Linear Embeddings are What You Need For Time-Series Forecasting",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2408.16122",
+      "matches": {
+        "线性预测器": [
+          "dlinear",
+          "linear model"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Virtual sensors for erroneous data repair in manufacturing a machine learning pipeline",
+      "year": "2023",
+      "url": "https://doi.org/10.1016/j.compind.2023.103917",
+      "matches": {
+        "时序修复": [
+          "data repair"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "What if Tomorrow is the World Cup Final? Counterfactual Time Series Forecasting with Textual Conditions",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.14422",
+      "matches": {
+        "反事实影响": [
+          "attribution",
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "What-If Explanations Over Time: Counterfactuals for Time Series Classification",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2603.27792",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "When Should Forecasting Models Listen to Text? Counterfactual Utility Routing for Multimodal Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1145/3767308.3835855",
+      "matches": {
+        "反事实影响": [
+          "counterfactual"
+        ]
+      },
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        4
+      ]
+    },
+    {
+      "title": "When Stale Constraints Go Unchecked: Budgeted Verification Failures in Inherited Agent Memory",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2608.25553",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "When to Repair a Graph ANN Index: A Matched-Budget Negative Result, and the Interpolated-Baseline Trap That Hid It",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.00728",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Where Does Weight-Space Programming Help in Repairing Vision Models?",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.28781",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Where Should a KV-Cache Repair Budget Go? Distractor Structure and Contextual Compatibility in Non-Prefix Reuse",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.06397",
+      "matches": {
+        "修复预算": [
+          "budget"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "A Latent Factor Model for Forecasting Realized Variances",
+      "year": "2020",
+      "url": "https://doi.org/10.1093/jjfinec/nbz036",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "A Latent Factor Model for Forecasting Realized Volatilities",
+      "year": "2017",
+      "url": "https://doi.org/10.2139/ssrn.3019144",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "A projected nonlinear state-space model for forecasting time series signals",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2311.13247",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Adaptive Latent Decomposition for Domain Generalization in Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1145/3819822",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Application of data compression techniques to time series forecasting",
+      "year": "2019",
+      "url": "https://arxiv.org/abs/1904.03825",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "CBR-fox: A Case-Based Explanation Method for Time Series Forecasting Models",
+      "year": "2023",
+      "url": "https://doi.org/10.1007/978-3-031-40177-0_13",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        8
+      ]
+    },
+    {
+      "title": "CONCORDANT MODELS FOR LATENT SPACE PROJECTIONS IN FORECASTING",
+      "year": "2021",
+      "url": "https://doi.org/10.14357/08696527210101",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Comparison and Explanation of Forecasting Algorithms for Energy Time Series",
+      "year": "2021",
+      "url": "https://doi.org/10.3390/math9212794",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        8
+      ]
+    },
+    {
+      "title": "Constrained Randomization of Time Series Data",
+      "year": "1998",
+      "url": "https://doi.org/10.1103/physrevlett.80.2105",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Deep Latent Factor Model for Spatio-Temporal Forecasting",
+      "year": "2024",
+      "url": "https://doi.org/10.1080/00401706.2024.2322661",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Differentiable latent structure discovery for interpretable forecasting in clinical time series",
+      "year": "2026",
+      "url": "https://doi.org/10.1186/s13040-026-00606-5",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Discovering Predictable Latent Factors for Time Series Forecasting",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2303.10426",
+      "matches": {},
+      "sources": [
+        "arxiv",
+        "crossref"
+      ],
+      "steps": [
+        1,
+        6
+      ]
+    },
+    {
+      "title": "Downstream sector with machine learning",
+      "year": "2022",
+      "url": "https://doi.org/10.1201/9781003279532-5",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "ED Revisits Forecasting: Utilizing Latent Models",
+      "year": "2019",
+      "url": "https://doi.org/10.1007/978-3-030-29513-4_52",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Enhancing Forestry Data Using Transformers for Downstream Machine Learning Tasks",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/sera69989.2026.11618684",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "FinDataClean: Cleaning Financial Time Series Data from Different Sources",
+      "year": "2026",
+      "url": "https://doi.org/10.32614/cran.package.findataclean",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Forecasting Market States",
+      "year": "2018",
+      "url": "https://doi.org/10.2139/ssrn.3215945",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Forecasting Time Series",
+      "year": "2002",
+      "url": "https://doi.org/10.1201/9781420056631.ch53",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        2
+      ]
+    },
+    {
+      "title": "Forecasting household debt with latent transition modelling",
+      "year": "2016",
+      "url": "https://doi.org/10.1080/13504851.2016.1257099",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Forecasting intermittent time series with Gaussian Processes and Tweedie likelihood",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2502.19086",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Functional Latent Dynamics for Irregularly Sampled Time Series Forecasting",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2405.03582",
+      "matches": {},
+      "sources": [
+        "arxiv",
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Gaussian Process Latent Variable Modeling for Few-Shot Time Series Forecasting",
+      "year": "2025",
+      "url": "https://doi.org/10.1109/tkde.2025.3573673",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "HiLSA: Structured Latent Similarity Regularization for Probabilistic Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/access.2026.3767537",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "IL-DiffTSF: Invertible Latent Diffusion for Probabilistic Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/jiot.2025.3636872",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Latent Gaussian dynamic factor modeling and forecasting for multivariate count time series",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2307.10454",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Latent-Regime Bias Auditing for Volatility Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/cifer67845.2026.11692382",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Learning Latent Seasonal-Trend Representations for Time Series Forecasting",
+      "year": "2022",
+      "url": "https://doi.org/10.52202/068431-2810",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Learning Latent Spaces for Domain Generalization in Time Series Forecasting",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2412.11171",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Machine Learning Data",
+      "year": "2021",
+      "url": "https://doi.org/10.1007/978-3-030-60032-7_4",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "MoHETS: Long-term Time Series Forecasting with Mixture-of-Heterogeneous-Experts",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.21866",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Model, Data and Reward Repair: Trusted Machine Learning for Markov Decision Processes",
+      "year": "2018",
+      "url": "https://doi.org/10.1109/dsn-w.2018.00064",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Multi-Source Conditional Fusion via Latent Diffusion for Time Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.2139/ssrn.7022904",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Overcoming missing data in spatial metabolomics with machine learning imputation to accelerate downstream discovery",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.isci.2026.115203",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Privacy-Enhanced Load Forecasting by Aligning Latent Distributions",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/cars70730.2026.11826653",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Re-Diffusion: Modeling Latent Residuals with Diffusion for Time-Series Forecasting",
+      "year": "2026",
+      "url": "https://doi.org/10.1145/3774904.3792539",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Reconstructing latent dynamical noise for better forecasting observables",
+      "year": "2018",
+      "url": "https://doi.org/10.1063/1.4996043",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    },
+    {
+      "title": "Scalable Feature Learning on Huge Knowledge Graphs for Downstream Machine Learning",
+      "year": "2025",
+      "url": "https://doi.org/10.52202/085713-5655",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        7
+      ]
+    },
+    {
+      "title": "Sequential Order-Robust Mamba for Time Series Forecasting",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2410.23356",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "TidyTimeSeries: Cleaning Financial Time Series Data from Different Sources",
+      "year": "2026",
+      "url": "https://doi.org/10.32614/cran.package.tidytimeseries",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Time Series Forecasting",
+      "year": "2021",
+      "url": "https://doi.org/10.1201/9781003139041-6",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "title": "TimeCatcher: A Variational Framework for Volatility-Aware Forecasting of Non-Stationary Time Series",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.20448",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "Timing calibration and spectral cleaning of LOFAR time series data",
+      "year": "2016",
+      "url": "https://doi.org/10.1051/0004-6361/201527809",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        3
+      ]
+    },
+    {
+      "title": "Vision-Enhanced Time Series Forecasting via Latent Diffusion Models",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2502.14887",
+      "matches": {},
+      "sources": [
+        "arxiv"
+      ],
+      "steps": [
+        1
+      ]
+    },
+    {
+      "title": "flowz: Local Latent Flow Forecasting with Empirical Calibration",
+      "year": "2026",
+      "url": "https://doi.org/10.32614/cran.package.flowz",
+      "matches": {},
+      "sources": [
+        "crossref"
+      ],
+      "steps": [
+        6
+      ]
+    }
+  ]
+}

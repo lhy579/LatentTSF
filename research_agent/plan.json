@@ -1,0 +1,93 @@
+{
+  "topic": "传感器尖峰干扰下，怎样用有限修改次数保护多步预测？",
+  "project": "LatentTSF",
+  "idea": "在逐时刻编码器与共享 DLinear 之间，用单小时编码增量和时间响应列计算反事实预测，按解码后的变化选择有限个修复点。",
+  "groups": {
+    "潜状态预测": [
+      "latenttsf",
+      "latent time series",
+      "latent space forecast",
+      "latent forecasting",
+      "latent states",
+      "latent representation"
+    ],
+    "线性预测器": [
+      "dlinear",
+      "linear forecasting",
+      "linear model",
+      "linear layers",
+      "linear time series"
+    ],
+    "时序修复": [
+      "data repair",
+      "data cleaning",
+      "spike",
+      "outlier",
+      "time series repair",
+      "series cleaning",
+      "corrupted",
+      "corruption",
+      "cleaning time series",
+      "repairing time series"
+    ],
+    "反事实影响": [
+      "counterfactual",
+      "influence function",
+      "perturbation",
+      "attribution",
+      "sensitivity",
+      "influence score"
+    ],
+    "修复预算": [
+      "budget",
+      "top-k",
+      "top k",
+      "limited repairs",
+      "limited number",
+      "resource constraint"
+    ]
+  },
+  "queries": [
+    [
+      "潜状态预测",
+      "latent time series forecasting"
+    ],
+    [
+      "线性预测器",
+      "DLinear time series forecasting"
+    ],
+    [
+      "时序修复",
+      "time series data repair outliers"
+    ],
+    [
+      "反事实影响",
+      "counterfactual time series forecasting"
+    ],
+    [
+      "修复预算",
+      "budget constrained data cleaning time series"
+    ],
+    [
+      "时序修复",
+      "robust time series forecasting corrupted observations"
+    ],
+    [
+      "反事实影响",
+      "time series forecasting influence functions"
+    ],
+    [
+      "修复预算",
+      "data repair budget downstream machine learning"
+    ],
+    [
+      "线性预测器",
+      "DLinear time series forecasting explanation"
+    ],
+    [
+      "潜状态预测",
+      "LatentTSF latent states forecasting"
+    ]
+  ],
+  "rounds": 8
+}
